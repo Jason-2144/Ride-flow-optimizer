@@ -1,0 +1,5 @@
+{
+  "name": "RideFlow Optimizer",
+  "description": "A spatial analytics tool that converts raw ride CSV data into H3 hexagonal clusters. It calculates optimal fleet supply to meet a 5-minute SLA using demand density algorithms and generates Kepler.gl compatible datasets for visualization. Includes AI-driven pacing strategies.",
+  "requestFramePermissions": []
+}
